@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damoze Motuma | Backend Developer</title>
+    <meta name="description" content="Professional Backend Developer specializing in robust systems, REST APIs, and database architectures from Ethiopia.">
+    <meta name="keywords" content="Backend Developer, Web Developer, REST APIs, Database Design, Ethiopia">
+    
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@300;400&display=swap" rel="stylesheet">
+     
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/services.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/switcher.css">
+</head>
+<body>
+    <div class="mobile-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <aside class="aside">
+        <div class="logo">
+            <span class="logo-text">Damoze<span class="highlight">.</span></span>
+            <div class="profession">Backend Developer</div>
+        </div>
+        
+        <div class="profile-img">
+            <img src="assets/images/profile.jpg" alt="Damoze Motuma" id="profile-picture">
+            <div class="profile-overlay">
+                <i class="fas fa-camera"></i>
+                <input type="file" id="profile-upload" accept="image/*" style="display: none;">
+            </div>  
+        </div>
+        
+        <nav class="nav">
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fas fa-home"></i>
+                <span class="nav-text">Home</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <i class="fas fa-user"></i>
+                <span class="nav-text">About</span>
+            </a>
+            <a href="#services" class="nav-link" data-section="services">
+                <i class="fas fa-list"></i>
+                <span class="nav-text">Services</span>
+            </a>
+            <a href="#portfolio" class="nav-link" data-section="portfolio">
+                <i class="fas fa-briefcase"></i>
+                <span class="nav-text">Portfolio</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span class="nav-text">Contact</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <p>&copy; <span id="current-year"></span> Damoze Motuma</p>
+            <div class="social-links">
+    <a href="#"><i class="fab fa-github"></i></a>
+    <a href="#"><i class="fab fa-linkedin"></i></a>
+    <a href="https://youtube.com/@Damozmoti" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+     </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Home Section -->
+<section id="home" class="section active">
+    <div class="container">
+        <div class="hero">
+            <div class="hero-left">
+                <div class="profile-photo-container">
+                    <div class="profile-photo-main">
+                        <img src="assets/images/profile.jpg" alt="Damoze Motuma" id="home-profile-picture">
+                    </div>
+                    <div class="photo-frame"></div>
+                </div>
+                <div class="photo-tagline">
+    <p class="tagline-text">
+        Known for <span class="highlight">clear communication</span> and a 
+        <span class="highlight">humble, teachable spirit</span>. I believe great 
+        work comes from <span class="highlight">listening first</span> and 
+        <span class="highlight">collaborating always</span>.
+    </p>
+        </div>
+                
+                <input type="file" id="home-profile-upload" accept="image/*" style="display: none;">
+            </div>
+            <div class="hero-right">
+                <h3 class="greeting">Hello, my name is</h3>
+                <h1 class="name">Damoze <span class="highlight">Motuma</span></h1>
+                <h3 class="title">I'm a <span class="typing"></span></h3>
+                
+                <p class="description">
+                    I specialize in building robust backend systems, REST APIs, and database architectures. 
+                    With expertise in modern web technologies, I deliver scalable solutions from Ethiopia to the world.
+                </p>
+                <div class="points-list">
+                    <div class="point-item">
+                        <i class="fas fa-code"></i>
+                        <p class="point-text">I build backend systems and share programming knowledge through real projects and YouTube tutorials.</p>
+                    </div>
+                    <div class="point-item">
+                        <i class="fas fa-rocket"></i>
+                        <p class="point-text">Creating scalable solutions with modern technologies like Node.js, Python, and cloud platforms.</p>
+                    </div>
+                </div>
+                
+                <!-- Buttons -->
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-briefcase"></i> Hire Me
+                    </a>
+                    <a href="assets/Damoze-Motuma-CV.pdf" class="btn btn-secondary" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I am a passionate Backend Developer with a strong focus on clean code, scalable systems, and efficient database design. Based in Ethiopia, I combine technical expertise with creative problem-solving.</p>
+                        <p>When I'm not coding, I create educational content on YouTube to help aspiring developers master backend development concepts.</p>
+                    </div>
+                    
+                    <div class="about-details">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Birthday:</span>
+                                <span class="info-value">1 january 2005</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Age:</span>
+                                <span class="info-value">21</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Website:</span>
+                                <span class="info-value">damoze.dev</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span class="info-value">damozemotumaguyasa@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Degree:</span>
+                                <span class="info-value">Software Engineering</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Phone:</span>
+                                <span class="info-value">+251 947236793</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">City:</span>
+                                <span class="info-value">Haramaya</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Freelance:</span>
+                                <span class="info-value available">Available</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-container">
+                        <h3 class="skills-title">Technical Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">PHP and Laravel</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">CSS and HTML</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Python and Django</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">MySQL/MongoDB</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">REST API Design</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Git and Github</span>
+                                    <span class="skill-percent">82%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="82"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-container">
+                        <div class="timeline education">
+                            <h3 class="timeline-title">Education</h3>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2028 - 2031</div>
+                                <div class="timeline-content">
+                                    <h4>Master in Software Engineering</h4>
+                                    <p>Haramaya University</p>
+                                    <p>Specialized in Distributed Systems and Database Architecture</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2023 - 2028</div>
+                                <div class="timeline-content">
+                                    <h4>Bachelor in Software Engineering</h4>
+                                    <p>Haramaya University</p>
+                                    <p>Graduated with Honors, focusing on Web Technologies</p>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="timeline experience">
+                            <h3 class="timeline-title">Experience</h3>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2028 - Present</div>
+                                <div class="timeline-content">
+                                    <h4>Senior Backend Developer</h4>
+                                    <p>Tech Solutions Ethiopia</p>
+                                    <p>Lead development of scalable microservices and REST APIs for enterprise clients</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2026- 2027</div>
+                                <div class="timeline-content">
+                                    <h4>Backend Developer</h4>
+                                    <p>Digital Innovations Inc.</p>
+                                    <p>Developed and maintained multiple web applications and database systems</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2023-2026</div>
+                                <div class="timeline-content">
+                                    <h4>Junior Developer</h4>
+                                    <p>StartUp Ethiopia</p>
+                                    <p>Assisted in building backend systems and learning industry best practices</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+<section id="services" class="section">
+    <div class="container">
+        <h2 class="section-title">My <span class="highlight">Services</span></h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-server"></i>
+                </div>
+                <h3 class="service-title">Backend Development</h3>
+                <p class="service-description">
+                    Build robust, scalable server-side applications using modern technologies and best practices.
+                </p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3 class="service-title">Database Design</h3>
+                <p class="service-description">
+                    Design optimized database schemas and implement efficient data storage solutions.
+                </p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 class="service-title">REST API Development</h3>
+                <p class="service-description">
+                    Create secure, well-documented RESTful APIs for web and mobile applications.
+                </p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="service-title">Cloud Integration</h3>
+                <p class="service-description">
+                    Deploy and manage applications on cloud platforms with focus on scalability.
+                </p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="service-title">Security Implementation</h3>
+                <p class="service-description">
+                    Implement security best practices and protect applications from vulnerabilities.
+                </p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+                <h3 class="service-title">Tech Education</h3>
+                <p class="service-description">
+                    Creating educational YouTube content to teach backend development, APIs, and database concepts.
+                </p>
+                <a href="https://youtube.com/@Damozmoti" target="_blank" class="service-link">
+                    Visit Channel <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<main>
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <div class="portfolio-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="api">APIs</button>
+                    <button class="filter-btn" data-filter="database">Database</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="backend">
+                        <div class="portfolio-img">
+                            <img src="assets/images/project1.jpg" alt="E-Commerce Backend System">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="portfolio-zoom"><i class="fas fa-search"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">E-Commerce Backend System</h3>
+                            <p class="portfolio-category">Backend Development</p>
+                            <p class="portfolio-description">Scalable e-commerce platform with payment integration</p>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="api">
+                        <div class="portfolio-img">
+                            <img src="assets/images/project2.jpg" alt="Real-time Chat API">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="portfolio-zoom"><i class="fas fa-search"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Real-time Chat API</h3>
+                            <p class="portfolio-category">API Development</p>
+                            <p class="portfolio-description">WebSocket-based real-time communication system</p>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="database">
+                        <div class="portfolio-img">
+                            <img src="assets/images/project3.jpg" alt="Inventory Management System">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="portfolio-zoom"><i class="fas fa-search"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Inventory Management System</h3>
+                            <p class="portfolio-category">Database Design</p>
+                            <p class="portfolio-description">Optimized database schema for inventory tracking</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 class="contact-subtitle">Have You Any Questions?</h3>
+                        <p class="contact-description">I'M AT YOUR SERVICE</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Call Me</h4>
+                                    <p>+251 947236793</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <p>damozemotumaguyasa@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Haramaya, Ethiopia</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Website</h4>
+                                    <p>www.damoze.dev</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h3 class="form-title">SEND ME AN EMAIL</h3>
+                        <p class="form-subtitle">I'M VERY RESPONSIVE TO MESSAGES</p>
+                        
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="subject" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="style-switcher">
+        <div class="style-switcher-toggler">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="theme-colors">
+            <h4>Theme Colors</h4>
+            <div class="colors">
+                <span class="color-1" data-color="#ff4b4b"></span>
+                <span class="color-2" data-color="#4b6cb7"></span>
+                <span class="color-3" data-color="#00c9a7"></span>
+                <span class="color-4" data-color="#ff6b6b"></span>
+                <span class="color-5" data-color="#ff9a00"></span>
+            </div>
+        </div>
+        <div class="day-night">
+            <i class="fas fa-moon"></i>
+        </div>
+    </div>
+    <div class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/main.js"></script>
+    <script src="js/typing-effect.js"></script>
+    <script src="js/switcher.js"></script>
+</body>
+</html>
