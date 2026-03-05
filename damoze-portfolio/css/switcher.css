@@ -1,0 +1,121 @@
+.style-switcher {
+    position: fixed;
+    right: 0;
+    top: 100px;
+    padding: 20px;
+    width: 250px;
+    background-color: var(--card-dark);
+    border-radius: 10px 0 0 10px;
+    box-shadow: var(--shadow-dark);
+    z-index: 100;
+    transform: translateX(100%);
+    transition: var(--transition-normal);
+}
+
+body.dark .style-switcher {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-dark);
+}
+
+.style-switcher.open {
+    transform: translateX(0);
+}
+
+.style-switcher-toggler {
+    position: absolute;
+    left: -45px;
+    top: 0;
+    width: 45px;
+    height: 45px;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px 0 0 10px;
+    cursor: pointer;
+}
+
+.style-switcher-toggler i {
+    color: white;
+    font-size: 20px;
+}
+
+.theme-colors {
+    margin-bottom: 20px;
+}
+
+.theme-colors h4 {
+    color: var(--text-light);
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.colors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.colors span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.colors span:hover {
+    transform: scale(1.1);
+}
+
+.color-1 {
+    background-color: #ff4b4b;
+}
+
+.color-2 {
+    background-color: #4b6cb7;
+}
+
+.color-3 {
+    background-color: #00c9a7;
+}
+
+.color-4 {
+    background-color: #ff6b6b;
+}
+
+.color-5 {
+    background-color: #ff9a00;
+}
+
+.day-night {
+    width: 100%;
+    height: 45px;
+    background-color: var(--card-dark);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-light);
+    font-size: 18px;
+    transition: var(--transition-fast);
+}
+
+.day-night:hover {
+    background-color: rgba(255, 75, 75, 0.1);
+}
+
+.day-night i {
+    transition: var(--transition-fast);
+}
+
+@media (max-width: 576px) {
+    .style-switcher {
+        width: 220px;
+        padding: 15px;
+    }
+}
